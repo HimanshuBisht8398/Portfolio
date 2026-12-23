@@ -9,24 +9,29 @@ import { navLinksdata } from '../../constants';
 const Navbar = () => {
   const [showMenu, setShowMenu]=useState(false)
   return (
-    <div className="w-full h-24 sticky top-0 z-50 bg-bodyColor mx-auto flex justify-between items-center font-titleFont border-b-[1px] border-b-gray-600">
-      <div>
-        <img src={logo} alt="logo" />
+    <div className="w-full h-20 md:h-24 sticky top-3 z-50 nav-glass-3d rounded-2xl mx-auto px-5 md:px-8 flex justify-between items-center font-titleFont mt-3 transition-all duration-300">
+      <div className="flex items-center">
+        <img
+          src={logo}
+          alt="logo"
+          className="h-12 md:h-14 w-auto drop-shadow-[0_6px_16px_rgba(255,1,79,0.28)] hover:scale-105 transition-transform duration-300"
+        />
       </div>
       <div>
-        <ul className="hidden mdl:inline-flex items-center gap-6 lg:gap-10">
+        <ul className="hidden mdl:inline-flex items-center gap-2 lg:gap-4">
           {navLinksdata.map(({ _id, title, link }) => (
             <li
-              className="text-base font-normal text-gray-400 tracking-wide cursor-pointer hover:text-designColor duration-300"
+              className="text-sm lg:text-base font-medium text-gray-300 tracking-wide cursor-pointer"
               key={_id}
             >
               <Link
-                activeClass="active"
+                activeClass="active !bg-designColor/15 !border-designColor/40 !shadow-[0_6px_18px_rgba(255,1,79,0.22),inset_0_1px_0_rgba(255,255,255,0.2)]"
                 to={link}
                 spy={true}
                 smooth={true}
-                offset={-70}
+                offset={-90}
                 duration={500}
+                className="inline-block px-3.5 py-2 rounded-xl border border-transparent hover:text-white hover:bg-white/5 hover:border-white/10 hover:-translate-y-0.5 hover:shadow-[0_8px_16px_rgba(0,0,0,0.45),inset_0_1px_0_rgba(255,255,255,0.16)] active:translate-y-0 transition-all duration-300"
               >
                 {title}
               </Link>
@@ -35,31 +40,31 @@ const Navbar = () => {
         </ul>
         <span
           onClick={() => setShowMenu(!showMenu)}
-          className="text-xl mdl:hidden bg-black w-10 h-10 inline-flex items-center justify-center rounded-full text-designColor cursor-pointer"
+          className="text-xl mdl:hidden bg-gradient-to-br from-[#232734] to-[#14171f] border border-white/10 w-11 h-11 inline-flex items-center justify-center rounded-xl text-designColor cursor-pointer shadow-keycap hover:-translate-y-0.5 active:translate-y-0.5 transition-all duration-300"
         >
           <FiMenu />
         </span>
         {showMenu && (
-          <div className="w-[80%] h-screen overflow-scroll absolute top-0 left-0 bg-gray-900 p-4 scrollbar-hide">
+          <div className="w-[82%] max-w-xs h-screen overflow-scroll fixed top-0 left-0 nav-glass-3d rounded-r-3xl p-6 scrollbar-hide z-50">
             <div className="flex flex-col gap-8 py-2 relative">
               <div>
-                <img className="w-32" src={logo} alt="logo" />
-                
+                <img className="w-32 drop-shadow-[0_6px_14px_rgba(255,1,79,0.28)]" src={logo} alt="logo" />
               </div>
-              <ul className="flex flex-col gap-4">
+              <ul className="flex flex-col gap-3">
                 {navLinksdata.map((item) => (
                   <li
                     key={item._id}
-                    className="text-base font-normal text-gray-400 tracking-wide cursor-pointer hover:text-designColor duration-300"
+                    className="text-base font-medium text-gray-300 tracking-wide cursor-pointer"
                   >
                     <Link
                       onClick={() => setShowMenu(false)}
-                      activeClass="active"
+                      activeClass="active !bg-designColor/15 !border-designColor/40"
                       to={item.link}
                       spy={true}
                       smooth={true}
-                      offset={-70}
+                      offset={-90}
                       duration={500}
+                      className="block px-4 py-3 rounded-xl border border-white/5 bg-white/[0.03] hover:text-designColor hover:bg-white/[0.07] hover:translate-x-1 transition-all duration-300 shadow-[0_6px_14px_rgba(0,0,0,0.4),inset_0_1px_0_rgba(255,255,255,0.08)]"
                     >
                       {item.title}
                     </Link>
@@ -69,7 +74,7 @@ const Navbar = () => {
               
               <span
                 onClick={() => setShowMenu(false)}
-                className="absolute top-4 right-4 text-gray-400 hover:text-designColor duration-300 text-2xl cursor-pointer"
+                className="absolute top-2 right-0 w-9 h-9 rounded-xl bg-white/5 border border-white/10 inline-flex items-center justify-center text-gray-300 hover:text-designColor duration-300 text-2xl cursor-pointer shadow-keycap"
               >
                 <MdClose />
               </span>

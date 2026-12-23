@@ -8,7 +8,7 @@ const Projects = () => {
   return (
     <section
       id="projects"
-      className="w-full py-20 border-b-[1px] border-b-black"
+      className="w-full py-20 section-divider-3d"
     >
       <div className="flex justify-center items-center text-center">
         
@@ -18,7 +18,7 @@ const Projects = () => {
           des="My Projects"
         />
       </div>
-      <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6 xl:gap-14">
+      <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-7 xl:gap-10 perspective-stage">
         <ProjectsCard
           title="INSTA BACKEND "
           des="Build Instgram backend using node JS  REST API with MongoDB Database including full authentication and autherization " 

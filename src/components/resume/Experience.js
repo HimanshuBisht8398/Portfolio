@@ -5,16 +5,16 @@ import ResumeCard from "./ResumeCard";
 const Experience = () => {
   return (
     <motion.div
-      initial={{ opacity: 0 }}
-      animate={{ opacity: 1, transition: { duration: 0.5 } }}
+      initial={{ opacity: 0, y: 18 }}
+      animate={{ opacity: 1, y: 0, transition: { duration: 0.5 } }}
       className="py-12 font-titleFont flex gap-20"
     >
-      <div>
+      <div className="w-full">
         <div className="flex flex-col gap-4">
           {/* <p className="text-sm text-designColor tracking-[4px]">2010 - 2022</p> */}
-          <h2 className="text-4xl font-bold">Job Experience</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-white text-3d-hero">Job Experience</h2>
         </div>
-        <div className="mt-14 w-full h-[1000px] border-l-[6px] border-l-black border-opacity-30 flex flex-col gap-10">
+        <div className="mt-10 w-full border-l-[4px] border-l-white/10 flex flex-col gap-8">
         <ResumeCard
             title="Node JS Developer"
             subTitle="Elite Mindz Pvt Ltd.- (May-15-2023 - PRESENT)"
