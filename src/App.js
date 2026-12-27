@@ -8,14 +8,13 @@ import Github from "./components/github/Github";
 import Navbar from "./components/navbar/Navbar";
 import Projects from "./components/projects/Projects";
 import Resume from "./components/resume/Resume";
-import SceneBackground from "./components/ui/SceneBackground";
+import Testimonial from "./components/tesimonial/Testimonial";
 
 function App() {
   return (
-    <div className="relative w-full min-h-screen text-lightText px-3 sm:px-4 overflow-x-clip">
-      <SceneBackground />
-      <div className="relative z-10 max-w-screen-xl mx-auto">
+    <div className="w-full h-auto bg-bodyColor text-lightText px-4">
         <Navbar />
+      <div className="max-w-screen-xl mx-auto">
         <Banner />
         <Features />
         <Projects />

@@ -11,12 +11,12 @@ const Resume = () => {
   const [experienceData, setExperienceData] = useState(false);
   const [achievementData, setAchievementData] = useState(false);
   return (
-    <section id="resume" className="w-full py-20 section-divider-3d">
+    <section id="resume" className="w-full py-20 border-b-[1px] border-b-black">
       <div className="flex justify-center items-center text-center">
-        <Title title="4+ YEARS OF INDUSTRY PROJECTS EXPERIENCE" des="My Resume" />
+        <Title title="1+ YEARS OF INDUSTRY PROJECTS EXPERIENCE" des="My Resume" />
       </div>
-      <div className="perspective-stage">
-        <ul className="w-full grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4 md:gap-5">
+      <div>
+        <ul className="w-full grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3">
           <li
             onClick={() =>
               setEducationData(true) &
@@ -24,8 +24,10 @@ const Resume = () => {
               setExperienceData(false) &
               setAchievementData(false)
             }
-            className={`resumeLi ${educationData ? "resumeLiActive" : "border-white/10"
-              }`}
+            className={`${educationData
+                ? "border-designColor rounded-lg"
+                : "border-transparent"
+              } resumeLi`}
           >
             Education
           </li>
@@ -36,8 +38,8 @@ const Resume = () => {
               setExperienceData(false) &
               setAchievementData(false)
             }
-            className={`resumeLi ${skillData ? "resumeLiActive" : "border-white/10"
-              }`}
+            className={`${skillData ? "border-designColor rounded-lg" : "border-transparent"
+              } resumeLi`}
           >
             Professional Skills
           </li>
@@ -48,8 +50,10 @@ const Resume = () => {
               setExperienceData(true) &
               setAchievementData(false)
             }
-            className={`resumeLi ${experienceData ? "resumeLiActive" : "border-white/10"
-              }`}
+            className={`${experienceData
+                ? "border-designColor rounded-lg"
+                : "border-transparent"
+              } resumeLi`}
           >
             Experience
           </li>
