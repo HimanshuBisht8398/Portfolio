@@ -10,9 +10,13 @@ const Experience = () => {
       className="py-12 font-titleFont flex gap-20"
     >
       <div className="w-full">
-        <div className="flex flex-col gap-4">
+        <div className="flex flex-wrap items-center gap-4">
           {/* <p className="text-sm text-designColor tracking-[4px]">2010 - 2022</p> */}
           <h2 className="text-3xl md:text-4xl font-bold text-white text-3d-hero">Job Experience</h2>
+          <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold tracking-wide text-white bg-gradient-to-r from-[#ff014f]/25 to-accentViolet/20 border border-designColor/40 shadow-[0_6px_16px_rgba(255,1,79,0.22),inset_0_1px_0_rgba(255,255,255,0.18)]">
+            <span className="w-2 h-2 rounded-full bg-designColor shadow-[0_0_8px_#ff014f]" />
+            Total 4+ Years of Experience
+          </span>
         </div>
         <div className="mt-10 w-full border-l-[4px] border-l-white/10 flex flex-col gap-8">
           <ResumeCard
