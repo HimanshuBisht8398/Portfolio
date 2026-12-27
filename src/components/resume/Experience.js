@@ -1,5 +1,5 @@
 import React from "react";
-import {motion} from "framer-motion"
+import { motion } from "framer-motion"
 import ResumeCard from "./ResumeCard";
 
 const Experience = () => {
@@ -15,13 +15,67 @@ const Experience = () => {
           <h2 className="text-3xl md:text-4xl font-bold text-white text-3d-hero">Job Experience</h2>
         </div>
         <div className="mt-10 w-full border-l-[4px] border-l-white/10 flex flex-col gap-8">
-        <ResumeCard
+          <ResumeCard
+            title="EZMS v3 — Enterprise Free Zone Management & Licensing Platform"
+            subTitle="sept 2025-present"
+            des={
+              <div className="flex flex-col gap-3">
+                <p>
+                  <span className="font-semibold text-gray-100">Project Overview:</span>{" "}
+                  A multi-tenant UAE Free Zone management platform that digitizes the complete business licensing lifecycle, including company registration, license applications, document verification, approval workflows, compliance, renewals, and payments.
+                </p>
+                <p>
+                  <span className="font-semibold text-gray-100">Tech Stack:</span>{" "}
+                  NestJS, TypeScript, React 18, Webpack Module Federation, MongoDB, Redis, RabbitMQ, BullMQ, OpenSearch, AWS S3, Azure Blob, Docker, Nginx.
+                </p>
+                <p className="font-medium text-gray-200 mt-1">
+                  Key Responsibilities &amp; Achievements:
+                </p>
+                <ul className="list-disc pl-5 flex flex-col gap-1.5 text-gray-300/90 group-hover:text-gray-100">
+                  <li>Developed and maintained a platform with 10 NestJS microservices and React-based admin and customer portals.</li>
+                  <li>Built low-code Form, Workflow, Document, and Email builders to automate application creation, approval processes, and document generation.</li>
+                  <li>Implemented secure data handling using AES-256-GCM, RSA-OAEP, MongoDB CSFLE, RBAC, and PII masking.</li>
+                  <li>Developed micro-frontend architecture using Webpack Module Federation for reusable components and shared authentication.</li>
+                  <li>Implemented asynchronous processing and background jobs using RabbitMQ, BullMQ, and Redis.</li>
+                  <li>Integrated OpenSearch, AWS S3, and Azure Blob Storage for enterprise search and document management.</li>
+                  <li>Integrated third-party services including DocuSign, World-Check AML, HyperVerge KYC, UAE Pass SSO, payment gateways, and blockchain-based document verification.</li>
+                </ul>
+              </div>
+            }
+          />
+          <ResumeCard
+            title="Software Developer Engineer"
+            subTitle="Rewind Healthcare Pvt. Ltd. (Nivaan) - (April 2025 - Sept 2025)"
+            des={
+              <div className="flex flex-col gap-3">
+                <p className="font-semibold text-gray-100">
+                  Project: EHR System for Healthcare Platform
+                </p>
+                <p>
+                  Contributed to the development and enhancement of a custom Electronic Health Record (EHR) system that tracks the full patient journey—from appointment booking to treatment documentation.
+                </p>
+                <p className="font-medium text-gray-200 mt-1">
+                  Key responsibilities and contributions included:
+                </p>
+                <ul className="list-disc pl-5 flex flex-col gap-1.5 text-gray-300/90 group-hover:text-gray-100">
+                  <li>Developed prescription PDF generation feature with a fixed header and footer layout.</li>
+                  <li>Enhanced patient listing interface for improved UX and UI consistency.</li>
+                  <li>Designed and implemented CRP and PRC enhancement modules to streamline clinical workflows.</li>
+                  <li>Improved appointment screen functionality by integrating WebSockets for real-time updates.</li>
+                  <li>Built and optimized marketing landing pages in Nextjs for targeting acute pain treatments across multiple locations.</li>
+                  <li>Worked on Redis for Data caching of master API’s Data &amp; for Rate limiting.</li>
+                  <li>Integrated Zoho CRM for efficient data flow and synchronization across systems.</li>
+                </ul>
+              </div>
+            }
+          />
+          <ResumeCard
             title="Node JS Developer"
-            subTitle="Elite Mindz Pvt Ltd.- (May-15-2023 - PRESENT)"
+            subTitle="Elite Mindz Pvt Ltd.- (15-May-2023 - 28-Feb-2025)"
             result="New Delhi"
             des="Here I working as a Node JS Backend Developer and here I used to make RESTFull API using NodeJS using SQL and NO-SQL DataBases Working on DQS Project"
           />
-        <ResumeCard
+          <ResumeCard
             title="Freelancer"
             subTitle="Self-Employeed (Nov 2022-April 2023)"
             result="Remote"

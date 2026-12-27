@@ -30,7 +30,7 @@ const Skills = () => {
     <motion.div
       initial={{ opacity: 0, y: 18 }}
       animate={{ opacity: 1, y: 0, transition: { duration: 0.5 } }}
-      className="w-full surface-3d rounded-3xl p-6 sm:p-8 lgl:p-12 mt-10 flex flex-col lgl:flex-row gap-10 lgl:gap-16 relative overflow-hidden"
+      className="w-full surface-3d rounded-3xl p-5 sm:p-8 lgl:p-12 mt-8 sm:mt-10 flex flex-col lgl:flex-row gap-8 sm:gap-10 lgl:gap-16 relative overflow-hidden"
     >
       <div
         aria-hidden="true"

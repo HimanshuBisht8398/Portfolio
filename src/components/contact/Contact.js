@@ -98,7 +98,7 @@ const Contact = () => {
             radiusClass="rounded-3xl"
             className="w-full h-full"
           >
-            <div className="w-full h-full surface-3d surface-3d-hover rounded-3xl p-6 sm:p-8 lgl:p-10 relative overflow-hidden flex flex-col justify-center">
+            <div className="w-full h-full surface-3d surface-3d-hover rounded-3xl p-4 sm:p-6 md:p-8 lgl:p-10 relative overflow-hidden flex flex-col justify-center">
               <div
                 aria-hidden="true"
                 className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-white/35 to-transparent"

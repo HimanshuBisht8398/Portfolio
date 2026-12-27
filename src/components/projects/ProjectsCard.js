@@ -84,7 +84,7 @@ const ProjectsCard = ({
           )}
 
           <div className="flex items-center justify-between">
-            <h3 className="text-base uppercase tracking-wider text-designColor font-semibold drop-shadow-[0_2px_10px_rgba(255,1,79,0.4)]">
+            <h3 className="text-sm sm:text-base uppercase tracking-wider text-designColor font-semibold drop-shadow-[0_2px_10px_rgba(255,1,79,0.4)] break-words">
               {title}
             </h3>
             {/* <div className="flex gap-2">

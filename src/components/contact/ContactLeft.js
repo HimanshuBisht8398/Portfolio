@@ -65,7 +65,7 @@ const ContactLeft = ({ imageSrc = contact3d }) => {
       radiusClass="rounded-3xl"
       className="w-full h-full"
     >
-      <div className="w-full h-full surface-3d surface-3d-hover p-6 sm:p-8 rounded-3xl flex flex-col gap-7 justify-between preserve-3d relative overflow-hidden">
+      <div className="w-full h-full surface-3d surface-3d-hover p-4 sm:p-6 md:p-8 rounded-3xl flex flex-col gap-6 sm:gap-7 justify-between preserve-3d relative overflow-hidden">
         {/* Top specular rim highlight */}
         <div
           aria-hidden="true"

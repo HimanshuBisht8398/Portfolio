@@ -10,7 +10,7 @@ const Card = ({title,des,icon}) => {
       radiusClass="rounded-2xl"
       className="h-full"
     >
-      <div className="w-full px-9 h-72 py-10 rounded-2xl surface-3d surface-3d-hover flex items-center group preserve-3d relative overflow-hidden">
+      <div className="w-full px-6 sm:px-9 h-60 sm:h-72 py-8 sm:py-10 rounded-2xl surface-3d surface-3d-hover flex items-center group preserve-3d relative overflow-hidden">
         {/* Top subtle edge glow */}
         <div
           aria-hidden="true"

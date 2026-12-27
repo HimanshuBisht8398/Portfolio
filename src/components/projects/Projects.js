@@ -9,7 +9,6 @@ import {
   FaGlobeAsia,
 } from "react-icons/fa";
 import Title from '../layouts/Title'
-import { projectOne, projectTwo, projectThree } from "../../assets/index";
 import { chatting, Ecomm, Insta, Extention, Recipe, Youtube } from '../../assets/index'
 import ProjectsCard from './ProjectsCard';
 
