@@ -49,6 +49,8 @@ const Skills = () => {
           <SkillBar label="Mongo DB" percent="85%" widthClass="w-[85%]" delay={0.29} />
           <SkillBar label="MySQL" percent="90%" widthClass="w-[90%]" delay={0.36} />
           <SkillBar label="Material UI" percent="95%" widthClass="w-[95%]" delay={0.43} />
+          <SkillBar label="Next Js" percent="95%" widthClass="w-[95%]" delay={0.43} />
+          <SkillBar label="Docker" percent="95%" widthClass="w-[95%]" delay={0.43} />
         </div>
       </div>
 
@@ -59,6 +61,8 @@ const Skills = () => {
           <SkillBar label="CSS3" percent="80%" widthClass="w-[80%]" delay={0.34} />
           <SkillBar label="JAVASCRIPT" percent="75%" widthClass="w-[75%]" delay={0.41} />
           <SkillBar label="SOFTWARE" percent="90%" widthClass="w-[90%]" delay={0.48} />
+          <SkillBar label="Nest Js" percent="95%" widthClass="w-[95%]" delay={0.43} />
+          <SkillBar label="Payment GateWay Integration" percent="95%" widthClass="w-[95%]" delay={0.43} />
         </div>
       </div>
     </motion.div>

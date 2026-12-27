@@ -13,6 +13,7 @@ import testimonialTwo from "./images/testmonial/testimonialTwo.png";
 import Youtube from "./images/projects/youtube.jpg"
 import quote from "./images/testmonial/quote.png";
 import contactImg from "./images/contact/contactImg.png";
+import contact3d from "./images/contact/contact3d.png";
 
 export {
   logo,
@@ -30,4 +31,5 @@ export {
   testimonialTwo,
   quote,
   contactImg,
+  contact3d,
 };

@@ -13,7 +13,7 @@ const Resume = () => {
   return (
     <section id="resume" className="w-full py-20 section-divider-3d">
       <div className="flex justify-center items-center text-center">
-        <Title title="1+ YEARS OF INDUSTRY PROJECTS EXPERIENCE" des="My Resume" />
+        <Title title="4+ YEARS OF INDUSTRY PROJECTS EXPERIENCE" des="My Resume" />
       </div>
       <div className="perspective-stage">
         <ul className="w-full grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4 md:gap-5">
@@ -24,9 +24,8 @@ const Resume = () => {
               setExperienceData(false) &
               setAchievementData(false)
             }
-            className={`resumeLi ${
-              educationData ? "resumeLiActive" : "border-white/10"
-            }`}
+            className={`resumeLi ${educationData ? "resumeLiActive" : "border-white/10"
+              }`}
           >
             Education
           </li>
@@ -37,9 +36,8 @@ const Resume = () => {
               setExperienceData(false) &
               setAchievementData(false)
             }
-            className={`resumeLi ${
-              skillData ? "resumeLiActive" : "border-white/10"
-            }`}
+            className={`resumeLi ${skillData ? "resumeLiActive" : "border-white/10"
+              }`}
           >
             Professional Skills
           </li>
@@ -50,9 +48,8 @@ const Resume = () => {
               setExperienceData(true) &
               setAchievementData(false)
             }
-            className={`resumeLi ${
-              experienceData ? "resumeLiActive" : "border-white/10"
-            }`}
+            className={`resumeLi ${experienceData ? "resumeLiActive" : "border-white/10"
+              }`}
           >
             Experience
           </li>
