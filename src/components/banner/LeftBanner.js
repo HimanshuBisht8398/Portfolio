@@ -6,7 +6,7 @@ import { SiMongodb, SiExpress, SiNodedotjs,SiHtml5,SiCss3,SiBootstrap,SiMysql} f
 
 const LeftBanner = () => {
     const [text] = useTypewriter({
-      words: ["Professional Web Developer.", "Full Stack Developer.", "UI Designer."],
+      words: ["A Professional Web Developer.", "A Full Stack Developer.", "A UI Designer.", "An AI Engineer."],
       loop: true,
       typeSpeed: 20,
       deleteSpeed: 10,
@@ -28,7 +28,7 @@ const LeftBanner = () => {
           Hi, I'm <span className="text-3d-accent capitalize">Himanshu </span>
         </h1>
         <h2 className="text-xl sm:text-3xl md:text-4xl font-bold text-gray-100 min-h-[2.6rem] sm:min-h-[3.2rem] text-3d-hero">
-          A <span>{text}</span>
+          <span>{text}</span>
           <Cursor
             cursorBlinking="false"
             cursorStyle="|"

@@ -2,7 +2,6 @@ import React, { useState } from 'react'
 import { Link } from "react-scroll";
 import { FiMenu } from "react-icons/fi";
 import { MdClose } from "react-icons/md";
-import { FaDownload } from "react-icons/fa";
 import {logo} from "../../assets/index"
 import { navLinksdata } from '../../constants';
 
@@ -37,16 +36,6 @@ const Navbar = () => {
               </Link>
             </li>
           ))}
-          <li className="ml-2">
-            <a
-              href={`${process.env.PUBLIC_URL}/Himanshu_Bisht_Resume.pdf`}
-              download="Himanshu_Bisht_Resume.pdf"
-              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold text-white bg-gradient-to-r from-[#ff014f] to-[#b8003c] border border-pink-300/30 shadow-[0_5px_0_#59001d,0_10px_20px_rgba(255,1,79,0.35),inset_0_1px_0_rgba(255,255,255,0.3)] hover:-translate-y-0.5 hover:shadow-[0_7px_0_#59001d,0_14px_26px_rgba(255,1,79,0.5)] active:translate-y-0.5 active:shadow-[0_2px_0_#59001d] transition-all duration-200 whitespace-nowrap"
-            >
-              <FaDownload className="text-xs" />
-              <span>Resume</span>
-            </a>
-          </li>
         </ul>
         <button
           type="button"
@@ -89,16 +78,6 @@ const Navbar = () => {
                     </li>
                   ))}
                 </ul>
-
-                <a
-                  href={`${process.env.PUBLIC_URL}/Himanshu_Bisht_Resume.pdf`}
-                  download="Himanshu_Bisht_Resume.pdf"
-                  onClick={() => setShowMenu(false)}
-                  className="inline-flex w-full items-center justify-center gap-2.5 px-4 py-3 rounded-xl text-sm font-semibold text-white bg-gradient-to-r from-[#ff014f] to-[#b8003c] border border-pink-300/30 shadow-[0_5px_0_#59001d,0_12px_24px_rgba(255,1,79,0.35),inset_0_1px_0_rgba(255,255,255,0.3)] active:translate-y-0.5 transition-all duration-200"
-                >
-                  <FaDownload className="text-xs" />
-                  <span>Download Resume</span>
-                </a>
                 
                 <button
                   type="button"

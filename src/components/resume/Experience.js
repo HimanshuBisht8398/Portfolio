@@ -20,8 +20,8 @@ const Experience = () => {
         </div>
         <div className="mt-10 w-full border-l-[4px] border-l-white/10 flex flex-col gap-8">
           <ResumeCard
-            title="EZMS v3 — Enterprise Free Zone Management & Licensing Platform"
-            subTitle="sept 2025-present"
+            title=" EZMS v3 — Enterprise Free Zone Management & Licensing Platform"
+            subTitle="Onov8 (Omni Innovations ) - sept 2025-present"
             des={
               <div className="flex flex-col gap-3">
                 <p>
