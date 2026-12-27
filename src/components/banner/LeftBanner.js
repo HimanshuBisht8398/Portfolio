@@ -1,7 +1,7 @@
 import React from 'react'
 import { useTypewriter, Cursor } from "react-simple-typewriter";
 import { motion } from "framer-motion";
-import { FaFacebookF, FaTwitter, FaLinkedinIn, FaReact, FaDownload, FaExternalLinkAlt } from "react-icons/fa";
+import { FaReact, FaDownload, FaExternalLinkAlt } from "react-icons/fa";
 import { SiMongodb, SiExpress, SiNodedotjs,SiHtml5,SiCss3,SiBootstrap,SiMysql} from "react-icons/si";
 
 const LeftBanner = () => {

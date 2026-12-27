@@ -1,5 +1,4 @@
 import React from 'react'
-import { HiArrowRight } from "react-icons/hi";
 import Tilt3D from "../ui/Tilt3D";
 
 const Card = ({title,des,icon}) => {

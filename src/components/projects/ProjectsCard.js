@@ -1,6 +1,5 @@
 import React from 'react'
-import { BsGithub } from "react-icons/bs";
-import { FaGlobe, FaBriefcase } from "react-icons/fa";
+import { FaBriefcase } from "react-icons/fa";
 import Tilt3D from "../ui/Tilt3D";
 
 const ProjectsCard = ({
